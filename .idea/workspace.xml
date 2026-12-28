@@ -6,9 +6,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="14c5dfed-96e4-4e7d-82b6-d8881d66da87" name="Changes" comment="checking 2">
-      <change afterPath="$PROJECT_DIR$/src/Ticket.java" afterDir="false" />
-    </list>
+    <list default="true" id="14c5dfed-96e4-4e7d-82b6-d8881d66da87" name="Changes" comment="checking 2" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -30,12 +28,12 @@
     &quot;assignee&quot;: &quot;MD-FAHIM786&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/MD-FAHIM786/Railway-Management-System&quot;,
-    &quot;accountId&quot;: &quot;2ce183b0-dbe5-433f-b77a-02a5f0bb8da8&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/MD-FAHIM786/Railway-Management-System",
+    "accountId": "6342b12f-e5fa-4d4f-beab-dfb9ca242388"
   }
-}</component>
+}]]></component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0009549303170355" />
