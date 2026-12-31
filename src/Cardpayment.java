@@ -1,3 +1,2 @@
-interface Cardpayment {
-    void pay(double amount);
+interface Cardpayment extends Payment {
 }

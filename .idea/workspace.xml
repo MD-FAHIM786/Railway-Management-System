@@ -6,7 +6,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
+<<<<<<< HEAD
     <list default="true" id="14c5dfed-96e4-4e7d-82b6-d8881d66da87" name="Changes" comment="" />
+=======
+    <list default="true" id="14c5dfed-96e4-4e7d-82b6-d8881d66da87" name="Changes" comment="checking 2" />
+>>>>>>> 4aa47108281b5393328774ebdacd6d8301fed9e3
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -28,14 +32,15 @@
     &quot;assignee&quot;: &quot;MD-FAHIM786&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/MD-FAHIM786/Railway-Management-System.git&quot;,
-    &quot;accountId&quot;: &quot;51ac7498-47b8-49e6-acae-0303304fd56b&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/MD-FAHIM786/Railway-Management-System",
+    "accountId": "6342b12f-e5fa-4d4f-beab-dfb9ca242388"
   }
-}</component>
+}]]></component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
+<<<<<<< HEAD
       <entry key="MS100" value="1.4950747388824726" />
       <entry key="MS500" value="3.2526164744791064" />
       <entry key="S2" value="6.015304502027205" />
@@ -91,6 +96,63 @@
       <entry key="H4" value="189.28785880028178" />
       <entry key="D1" value="190.7129871049992" />
       <entry key="W1" value="190.95895738262044" />
+=======
+      <entry key="MS100" value="1.0009549303170355" />
+      <entry key="MS500" value="1.4270728619612303" />
+      <entry key="S2" value="3.7443742293595803" />
+      <entry key="S5" value="6.10116786821948" />
+      <entry key="S10" value="7.91833296177652" />
+      <entry key="S30" value="10.786855934017241" />
+      <entry key="S60" value="13.418071537502428" />
+      <entry key="M2" value="19.29311504555548" />
+      <entry key="M5" value="34.55163277874282" />
+      <entry key="M10" value="46.93189558930725" />
+      <entry key="M15" value="52.72515281139206" />
+      <entry key="M30" value="59.66287181666441" />
+      <entry key="H1" value="63.638316808555516" />
+      <entry key="H2" value="65.76838050251446" />
+      <entry key="H4" value="66.87116824775633" />
+      <entry key="D1" value="67.81002422099473" />
+      <entry key="W1" value="67.97281523418303" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.5492883007121845E-228" />
+      <entry key="S2" value="1.1156630771291223E-57" />
+      <entry key="S5" value="1.6558203819332913E-23" />
+      <entry key="S10" value="4.069177290231147E-12" />
+      <entry key="S30" value="1.59649980815979E-4" />
+      <entry key="S60" value="0.01263526734248149" />
+      <entry key="M2" value="0.1124067050601586" />
+      <entry key="M5" value="0.4171736671499158" />
+      <entry key="M10" value="0.6458898258603516" />
+      <entry key="M15" value="0.747203611551576" />
+      <entry key="M30" value="0.8644094004298984" />
+      <entry key="H1" value="0.9297361993758755" />
+      <entry key="H2" value="0.9642282921465619" />
+      <entry key="H4" value="0.9819512677045441" />
+      <entry key="D1" value="0.9969690032047153" />
+      <entry key="W1" value="0.9995664369343439" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9601741121435446" />
+      <entry key="MS500" value="1.4133682454340193" />
+      <entry key="S2" value="3.723427084810379" />
+      <entry key="S5" value="6.067872226725183" />
+      <entry key="S10" value="7.872406715004397" />
+      <entry key="S30" value="10.73511991038734" />
+      <entry key="S60" value="13.363615032172351" />
+      <entry key="M2" value="19.335324872793446" />
+      <entry key="M5" value="34.91675073070646" />
+      <entry key="M10" value="47.543871309623405" />
+      <entry key="M15" value="53.44742097593213" />
+      <entry key="M30" value="60.51345308206616" />
+      <entry key="H1" value="64.56075494696269" />
+      <entry key="H2" value="66.72885757263188" />
+      <entry key="H4" value="67.85121753307374" />
+      <entry key="D1" value="68.80667249211791" />
+      <entry key="W1" value="68.97233575981882" />
+>>>>>>> 4aa47108281b5393328774ebdacd6d8301fed9e3
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -142,4 +204,12 @@
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+<<<<<<< HEAD
+=======
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="checking" />
+    <MESSAGE value="checking 2" />
+    <option name="LAST_COMMIT_MESSAGE" value="checking 2" />
+  </component>
+>>>>>>> 4aa47108281b5393328774ebdacd6d8301fed9e3
 </project>
