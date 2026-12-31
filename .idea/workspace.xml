@@ -8,8 +8,7 @@
   <component name="ChangeListManager">
     <list default="true" id="14c5dfed-96e4-4e7d-82b6-d8881d66da87" name="Changes" comment="checking 2">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Passenger.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Passenger.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/User.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/User.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Train.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Train.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -35,66 +34,66 @@
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;url&quot;: &quot;https://github.com/MD-FAHIM786/Railway-Management-System&quot;,
-    &quot;accountId&quot;: &quot;6342b12f-e5fa-4d4f-beab-dfb9ca242388&quot;
+    &quot;accountId&quot;: &quot;2ce183b0-dbe5-433f-b77a-02a5f0bb8da8&quot;
   }
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000000121245" />
-      <entry key="MS500" value="1.0113959962517136" />
-      <entry key="S2" value="1.5495250456965983" />
-      <entry key="S5" value="2.2340760792030046" />
-      <entry key="S10" value="2.9307616018980234" />
-      <entry key="S30" value="4.979347891782798" />
-      <entry key="S60" value="6.432872240324989" />
-      <entry key="M2" value="7.5278005686975344" />
-      <entry key="M5" value="8.895404944377795" />
-      <entry key="M10" value="14.609219120258468" />
-      <entry key="M15" value="22.329110068552957" />
-      <entry key="M30" value="40.166286954648754" />
-      <entry key="H1" value="56.66328305154795" />
-      <entry key="H2" value="67.97354820111174" />
-      <entry key="H4" value="74.60916380505344" />
-      <entry key="D1" value="80.71216062021314" />
-      <entry key="W1" value="81.81460131712646" />
+      <entry key="MS100" value="1.000000000000028" />
+      <entry key="MS500" value="1.0021451397051708" />
+      <entry key="S2" value="1.3627381981342372" />
+      <entry key="S5" value="2.370268042762121" />
+      <entry key="S10" value="3.6528830368265703" />
+      <entry key="S30" value="6.6904019504633485" />
+      <entry key="S60" value="9.315229342841903" />
+      <entry key="M2" value="13.076434775968139" />
+      <entry key="M5" value="19.22784169937722" />
+      <entry key="M10" value="29.873227642045155" />
+      <entry key="M15" value="41.81708467510284" />
+      <entry key="M30" value="68.20422008995084" />
+      <entry key="H1" value="92.24362863104082" />
+      <entry key="H2" value="108.66332343251844" />
+      <entry key="H4" value="118.28633941612415" />
+      <entry key="D1" value="127.13339305213218" />
+      <entry key="W1" value="128.731285811405" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="1.7008749711208236E-138" />
-      <entry key="S10" value="1.3041759739854212E-69" />
-      <entry key="S30" value="1.0925602566099012E-23" />
-      <entry key="S60" value="3.305389926483568E-12" />
-      <entry key="M2" value="1.818073135625617E-6" />
-      <entry key="M5" value="0.005056436292857881" />
-      <entry key="M10" value="0.07110862319619102" />
-      <entry key="M15" value="0.17163855381413673" />
-      <entry key="M30" value="0.4142928358228476" />
-      <entry key="H1" value="0.6436558364707391" />
-      <entry key="H2" value="0.8022816441068181" />
-      <entry key="H4" value="0.8957017606920388" />
-      <entry key="D1" value="0.9818095180019082" />
-      <entry key="W1" value="0.9973808697844956" />
+      <entry key="MS100" value="1.7971583956865137E-143" />
+      <entry key="MS500" value="2.8243419146172236E-29" />
+      <entry key="S2" value="7.290052689241905E-8" />
+      <entry key="S5" value="0.0014090836529710668" />
+      <entry key="S10" value="0.042588037204833576" />
+      <entry key="S30" value="0.710268957966201" />
+      <entry key="S60" value="1.7738437102172528" />
+      <entry key="M2" value="2.9357767773111596" />
+      <entry key="M5" value="4.275527846599557" />
+      <entry key="M10" value="5.718504177584564" />
+      <entry key="M15" value="6.807180144928424" />
+      <entry key="M30" value="8.664190251459422" />
+      <entry key="H1" value="10.080451497403999" />
+      <entry key="H2" value="10.966079042213028" />
+      <entry key="H4" value="11.46286149687041" />
+      <entry key="D1" value="11.907522326729376" />
+      <entry key="W1" value="11.986714470577676" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.3375947345043093E-5" />
-      <entry key="MS500" value="0.11189847874077144" />
-      <entry key="S2" value="0.9758131623174171" />
-      <entry key="S5" value="1.867177316461645" />
-      <entry key="S10" value="2.6523256671065245" />
-      <entry key="S30" value="4.7705146683469755" />
-      <entry key="S60" value="6.286419001103537" />
-      <entry key="M2" value="7.438904378498877" />
-      <entry key="M5" value="8.857323214543102" />
-      <entry key="M10" value="14.648469667741528" />
-      <entry key="M15" value="22.472040464270222" />
-      <entry key="M30" value="40.558634670258925" />
-      <entry key="H1" value="57.29274221372724" />
-      <entry key="H2" value="68.7676718728189" />
-      <entry key="H4" value="75.50048217520586" />
-      <entry key="D1" value="81.69319350421388" />
-      <entry key="W1" value="82.81187005829923" />
+      <entry key="MS100" value="0.8950250709279969" />
+      <entry key="MS500" value="0.9801499582968137" />
+      <entry key="S2" value="1.3547075250551461" />
+      <entry key="S5" value="2.3640308321768164" />
+      <entry key="S10" value="3.6730728611921677" />
+      <entry key="S30" value="7.324075762132823" />
+      <entry key="S60" value="10.993070655791804" />
+      <entry key="M2" value="15.920813394781" />
+      <entry key="M5" value="23.438824617925658" />
+      <entry key="M10" value="35.538929831814336" />
+      <entry key="M15" value="48.57660826158999" />
+      <entry key="M30" value="76.83260205488841" />
+      <entry key="H1" value="102.30120510916933" />
+      <entry key="H2" value="119.61634372565943" />
+      <entry key="H4" value="129.74220717167913" />
+      <entry key="D1" value="139.03967958488474" />
+      <entry key="W1" value="140.71782194260172" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -109,27 +108,28 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/SILICON TECH/IdeaProjects/Railway Management System&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/SILICON TECH/IdeaProjects/Railway Management System",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "editor.preferences.completion.inline"
   }
-}</component>
+}]]></component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-c43a25bc677f-intellij.indexing.shared.core-IU-263.9005.84" />
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
       </set>
     </attachedChunks>
   </component>
