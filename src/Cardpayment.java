@@ -1,0 +1,2 @@
+interface Cardpayment extends Payment {
+}

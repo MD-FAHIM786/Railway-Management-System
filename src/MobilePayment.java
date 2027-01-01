@@ -1,0 +1,2 @@
+interface MobilePayment extends Payment {
+}
