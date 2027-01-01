@@ -1,34 +1,49 @@
 public class Train {
    private int trainID;
-   private String trainName ;
-   private String destintion;
-   private int totalSeat;
+   private String trainName;
+   private String destination;
    private String departureTime;
    private int totalSeats;
    private int availableSeats;
-   public Train(int trainID,String trainName,String destintion,int totalSeat,String departureTime,int availableSeats) {
+
+   public Train(int trainID, String trainName, String destination, int totalSeats, String departureTime, int availableSeats) {
       this.trainID = trainID;
       this.trainName = trainName;
-      this.destintion = destintion;
-      this.totalSeat = totalSeat;
+      this.destination = destination;
       this.departureTime = departureTime;
-      this.totalSeats = totalSeat;
+      this.totalSeats = totalSeats;
       this.availableSeats = availableSeats;
    }
 
-   public String getDestintion() {
-      return destintion;
+   public int getTrainId() {
+      return trainID;
    }
- public void setSchedule(int Time) {
-    this.Time=Time ;
- }
- public int checkSeats(){
-    return availableSeats;
- }
-  public boolean bookSeat(int seatNo){}
 
+   public String getTrainName() {
+      return trainName;
+   }
 
+   public String getDestination() {
+      return destination;
+   }
 
+   public void setSchedule(String time) {
+      this.departureTime = time;
+   }
 
+   public String getDepartureTime() {
+      return departureTime;
+   }
 
+   public int checkSeats(){
+      return availableSeats;
+   }
+
+   public boolean bookSeat(int seatNo){
+      if (seatNo < 1 || seatNo > totalSeats || availableSeats <= 0) {
+         return false;
+      }
+      availableSeats--;
+      return true;
+   }
 }

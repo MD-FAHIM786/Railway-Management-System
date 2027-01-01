@@ -1,9 +1,9 @@
 public class Admin extends User{
     private String adminCode;
     private RailwaySystem railwaySystem;
-    public Admin(int id, String name, String password, String adminCode, RailwaySystem railwaySystem )
+    public Admin(int id, String name, int password, String adminCode, RailwaySystem railwaySystem )
     {
-        super(id,name,password);
+        super(name,id,password);
         this.adminCode= adminCode;
         this.railwaySystem=railwaySystem;
     }

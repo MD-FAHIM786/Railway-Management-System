@@ -1,4 +1,4 @@
-class BookingConfirmation implements MobilePayment, Cardpayment {
+public class BookingConfirmation implements MobilePayment, Cardpayment {
     private final String mobileNumber;
     private final String cardNumber;
 

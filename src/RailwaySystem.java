@@ -2,9 +2,15 @@ public class RailwaySystem {
     private Train[] trains = new Train[50];
     private int count = 0;
     public void addTrain( Train train){
-        trains[count]= train;
-        count++;
-        System.out.println("Train added ");
+        if (train == null) {
+            System.out.println("Train cannot be null");
+        } else if (count >= trains.length) {
+            System.out.println("No more trains can be added");
+        } else {
+            trains[count]= train;
+            count++;
+            System.out.println("Train added ");
+        }
     }
     public void removeTrain (int trainId){
         for(int i=0; i<count; i++){
